@@ -1,0 +1,528 @@
+/* Estilos Gerais */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    overflow-x: hidden;
+}
+
+h2, h3 {
+    color: #333;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.container {
+    width: 90%;
+    margin: 0 auto;
+}
+
+/* Cabeçalho */
+#header {
+    background-color: #163172;
+    color: white;
+    padding: 10px 0;
+}
+
+#header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#header h1 {
+    margin-left: 10px;
+}
+
+#header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+#header nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+#header nav a:hover {
+    text-decoration: underline;
+}
+
+
+#sobre-loja {
+    background-color: white;
+    padding: 20px 0;
+}
+
+#sobre-loja .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#sobre-loja .imagem-loja img {
+    width: 80%;
+    height: 88%;
+    object-fit: cover;
+}
+
+#sobre-loja .descricao-loja {
+    max-width: 60%;
+}
+
+#sobre-loja h2 {
+    font-size: 2em;
+    color: #333;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #007bff; 
+}
+
+#sobre-loja .descricao-loja p {
+    color: #555;
+}
+
+
+#produtos {
+    background-color: white;
+    padding: 40px 0;
+    
+}
+
+#produtos h2 {
+    font-size: 2em;
+    color: #333;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    position: relative;
+}
+
+#produtos h2::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 89vw; 
+    height: 2px;
+    background-color: #007bff;
+    
+}
+
+#produtos .container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.produto {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 20px;
+    text-align: center;
+}
+
+.produto img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.produto h3 {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+#contato {
+    background-color: white;
+    padding: 40px 0;
+}
+
+#contato .container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+#contato h2 {
+    font-size: 2em;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+}
+
+.form-group {
+    text-align: left;
+}
+
+.form-group label {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    max-width: 400px;  
+    padding: 8px;      
+    font-size: 14px;    
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+    margin: 0 auto;     
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 100px;  
+}
+
+
+button {
+    padding: 12px 20px; 
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    width: auto;
+    align-self: flex-start; 
+    margin-top: 15px; 
+}
+
+#footer {
+    background-color: #163172;
+    color: white;
+    padding: 20px 0;
+    font-size: 14px;
+}
+
+#footer .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+
+.footer-left {
+    flex: 1;
+    text-align: left;
+}
+
+
+.footer-middle {
+    flex: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-middle nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.footer-middle nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-middle nav a:hover {
+    text-decoration: underline;
+}
+
+
+.footer-right {
+    flex: 1;
+    text-align: right;
+}
+
+.footer-right p {
+    margin: 5px 0;
+}
+
+.footer-right a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-right a:hover {
+    text-decoration: underline;
+}
+
+
+.footer-bottom {
+    text-align: center;
+    font-size: 12px;
+    border-top: 1px solid #ddd;
+    padding-top: 10px;
+}
+
+.footer-bottom p {
+    margin: 0;
+}
+
+
+
+/* Responsividade para Tablet */
+@media (max-width: 1023px) {
+    #header nav ul {
+        gap: 10px;
+    }
+
+    #sobre-loja .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #produtos .container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #contato {
+    background-color: white;
+    padding: 40px 0;
+    text-align: center;
+}
+
+#contato .container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+#contato h2 {
+    font-size: 2em;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+    form {
+        gap: 12px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        font-size: 14px;
+        padding: 8px; 
+    }
+
+    button {
+        font-size: 14px;
+        padding: 10px 15px; 
+    }
+
+    #footer .container {
+        padding: 0 15px; 
+    }
+
+    
+    .footer-content {
+        flex-direction: column;
+        align-items: center; 
+        text-align: center; 
+    }
+
+    
+    .footer-left {
+        margin-bottom: 15px; 
+    }
+
+    
+    .footer-middle {
+        margin-bottom: 15px; 
+    }
+
+    
+    .footer-right {
+        margin-bottom: 15px; 
+    }
+
+    .footer-middle nav ul {
+        display: flex;
+        flex-direction: column; 
+        gap: 10px; 
+    }
+
+    .footer-middle nav a {
+        font-size: 14px; 
+    }
+
+    .footer-right p {
+        font-size: 14px; 
+    }
+
+    .footer-right a {
+        font-size: 14px; 
+    }
+    
+    .footer-bottom {
+        font-size: 12px; 
+        margin-top: 20px; 
+    }
+}
+
+
+/* Responsividade para Mobile */
+@media (max-width: 640px) {
+    .container {
+        max-width: 100%; 
+        padding: 0 10px; 
+        box-sizing: border-box; 
+    }
+
+    #header h1 {
+        font-size: 1.4em;  
+    }
+
+    
+    #header nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    
+    #sobre-loja .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    
+    #produtos .container {
+        grid-template-columns: 1fr; 
+        gap: 10px; 
+    }
+
+    
+    #produtos .produto {
+        width: 100%; 
+        box-sizing: border-box; /
+    }
+
+    
+    #produtos .produto img {
+        width: 100%; 
+        height: auto; 
+        object-fit: cover; 
+    }
+
+    
+    #sobre-loja .imagem-loja img {
+        width: 100%; 
+        max-width: 100%;
+        height: auto;
+        object-fit: contain; 
+    }
+
+    #contato .container {
+        padding: 0 10px;
+    }
+
+    form {
+        gap: 10px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+        #footer .container {
+        padding: 0 10px; 
+    }
+
+    .footer-content {
+        flex-direction: column; 
+        align-items: center; 
+        text-align: center; 
+    }
+
+    
+    .footer-left {
+        margin-bottom: 10px; 
+    }
+
+    
+    .footer-middle {
+        margin-bottom: 10px; 
+    }
+
+    .footer-middle nav ul {
+        display: flex;
+        flex-direction: column; 
+        gap: 8px;
+    }
+
+    .footer-middle nav a {
+        font-size: 14px; 
+    }
+
+
+    .footer-right p {
+        font-size: 14px; 
+    }
+
+    .footer-right a {
+        font-size: 14px; 
+    }
+
+    .footer-bottom {
+        font-size: 12px; 
+        margin-top: 15px; 
+    }
+
+    .footer-left img {
+        max-width: 100%; 
+        height: auto;
+    }
+
+    .footer-middle .social-icons {
+        margin-top: 15px; 
+        font-size: 18px; 
+    }
+
+    .footer-middle .social-icons a {
+        margin: 0 8px; 
+    }
+}
